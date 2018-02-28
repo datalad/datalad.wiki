@@ -8,7 +8,7 @@ DataLad is
 - data crawler
 - ... please visit http://datalad.org for more information
 
-If you found DataLad useful, please contribute to our [Testimonials] page.
+If you found DataLad useful, please contribute to our [Testimonials](https://github.com/datalad/datalad/wiki/Testimonials) page.
 
 If you found a bug, [file an issue](https://github.com/datalad/datalad/issues).
 
