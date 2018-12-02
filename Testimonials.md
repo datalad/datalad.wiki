@@ -14,3 +14,7 @@
 > @datalad 's new "run" command looks great for reproducible science! Captures commands -> results. http://datalad.org/for/reproducible-science
 
  -- Alejandro de la Vega (@adelavega, [twitter](https://twitter.com/elneurozorro/status/921471929458024448))
+
+> Creating @datalad datasets and analyzing them with "datalad run"... I'm going mad with power!!! #versioncontrol #reproducibility @yarikoptic
+
+ -- Samuel Nastase (@snastase, [twitter](https://twitter.com/samnastase/status/1064635456804003840))
