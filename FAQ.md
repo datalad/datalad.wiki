@@ -16,7 +16,7 @@ if current branch is tracking `origin`, datalad will first publish to `datalad-p
 
 # How to configure "insecure" local credentials store
 
-Often, e.g. in case of remote servers and automated crawling etc, it is desired to store credentials while relying solely on filesystem level protection.  For that purpose, create `~/.local/share/python_keyring/keyringrc.cfg` with
+Often, e.g. in case of remote servers and automated crawling etc, it is desired to store credentials while relying solely on filesystem level protection.  For that purpose, create `~/.config/python_keyring/keyringrc.cfg` with
 
 ```
 [backend]
