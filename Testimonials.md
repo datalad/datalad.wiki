@@ -1,3 +1,4 @@
+More testimonials could be found at https://helmholtz.software/software/datalad
 
 > The @datalad project doesn't receive nearly enough kudos, so here is an official endorsement tweet from yours truly \o/  #fromtartodatalad #justuseit
 
